@@ -104,7 +104,7 @@ div.ellipsis {
 
 <div>
 <span class="progress">
-<span style="background-color: #dea584;width: 46.943%;" class="progress-item"></span><span style="background-color: #db5855;width: 20.798%;" class="progress-item"></span><span style="background-color: #b07219;width: 10.060%;" class="progress-item"></span><span style="background-color: #f1e05a;width: 9.496%;" class="progress-item"></span><span style="background-color: #c065db;width: 5.547%;" class="progress-item"></span><span style="background-color: #555555;width: 4.111%;" class="progress-item"></span><span style="background-color: #3178c6;width: 2.353%;" class="progress-item"></span><span style="background-color: #89e051;width: 0.559%;" class="progress-item"></span><span style="background-color: #427819;width: 0.106%;" class="progress-item"></span><span style="background-color: #384d54;width: 0.026%;" class="progress-item"></span>
+<span style="background-color: #dea584;width: 46.939%;" class="progress-item"></span><span style="background-color: #db5855;width: 20.796%;" class="progress-item"></span><span style="background-color: #b07219;width: 10.059%;" class="progress-item"></span><span style="background-color: #f1e05a;width: 9.496%;" class="progress-item"></span><span style="background-color: #c065db;width: 5.556%;" class="progress-item"></span><span style="background-color: #555555;width: 4.110%;" class="progress-item"></span><span style="background-color: #3178c6;width: 2.352%;" class="progress-item"></span><span style="background-color: #89e051;width: 0.559%;" class="progress-item"></span><span style="background-color: #427819;width: 0.106%;" class="progress-item"></span><span style="background-color: #384d54;width: 0.026%;" class="progress-item"></span>
 </span>
 </div>
 
@@ -152,7 +152,7 @@ fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"></path></svg>
 viewBox="0 0 16 16" version="1.1" width="16" height="16"><path
 fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"></path></svg>
 <span class="lang">Emacs Lisp</span>
-<span class="percent">5.55%</span>
+<span class="percent">5.56%</span>
 </li>
 
 
